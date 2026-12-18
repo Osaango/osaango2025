@@ -3,6 +3,24 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CallToAction from '../components/CallToAction.astro';
 import Icon from '../components/Icon.astro';
 
+const recordedTalks = [
+  {
+    event: 'apidays / FOST Munich', date: 'July 2026',
+    title: 'Beyond Predictive Maintenance: Your Machine Has APIs. Does Your Ecosystem?',
+    videoId: 'Pcs79iyXG08', slides: null,
+  },
+  {
+    event: 'apidays India', date: 'August 2026',
+    title: 'Fixing API Chaos: A Practical, Open Method to Structure API Work',
+    videoId: 'tzECMYZD1EM', slides: 'https://speakerdeck.com/apidays/marjukka-niinioja-fixing-api-chaos',
+  },
+  {
+    event: 'Nordic APIs Summit, Stockholm', date: 'October 2026',
+    title: 'Why Being “AI-Ready” Is as Much Psychology as Technology',
+    videoId: 'aOdPPHGRcLA', slides: null,
+  },
+];
+
 const themes = [
   {
     title: 'Beyond the API Economy',
@@ -39,6 +57,44 @@ const themes = [
       <p>The talks are designed for audiences who want more than technology trends. They connect strategy, architecture, product thinking, operating models and practical delivery, and are grounded in work with real organisations.</p>
     </section>
 
+    <section class="appearances-section" aria-labelledby="appearances-title">
+      <div class="format-section">
+        <p class="eyebrow"><span></span> Selected appearances in 2026</p>
+        <h2 id="appearances-title">Watch Marjukka presenting.</h2>
+        <p>Conference talks on API ecosystems, practical operating methods and the human side of AI readiness.</p>
+      </div>
+      <div class="recording-grid">
+        {recordedTalks.map((talk) => (
+          <article class="recording-card">
+            <a class="video-preview" href={`https://youtu.be/${talk.videoId}`} aria-label={`Watch ${talk.title} at ${talk.event} on YouTube`}>
+              <img src={`https://i.ytimg.com/vi/${talk.videoId}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+              <span class="video-label">Watch on YouTube <Icon icon="arrow-right" /></span>
+            </a>
+            <div class="recording-copy">
+              <p class="appearance-meta">Talk · {talk.event} · {talk.date}</p>
+              <h3>{talk.title}</h3>
+              {talk.slides && <a href={talk.slides}>View slides <Icon icon="arrow-right" /></a>}
+            </div>
+          </article>
+        ))}
+      </div>
+      <div class="additional-appearances">
+        <h3>Also on stage</h3>
+        <ul class="appearance-list">
+          <li><strong>API Conference Berlin · November 2026</strong><p>Talk: Fixing API Chaos: A Practical, Open Method to Structure API Work. Also presented at apidays India.</p><a href="https://apiconference.net/berlin/program-berlin/">Programme <Icon icon="arrow-right" /></a></li>
+          <li><strong>APIOps Paris / FOST · December 2026</strong><p>Opening talk: Why API Management Isn't Enough.</p><a href="https://www.apiops.info/paris/">Programme <Icon icon="arrow-right" /></a></li>
+        </ul>
+      </div>
+      <div class="additional-appearances">
+        <h3>Workshops and facilitation</h3>
+        <ul class="appearance-list">
+          <li><strong>APIOps Helsinki · June 2026</strong><p>Conference organisation, orientation and clinics: APIOps in 20 Minutes; Design Your APIOps Operating Model; strategy, governance and platform design.</p><div class="resource-links"><a href="https://www.apiops.info/slides/helsinki2026/niinioja-apiops-helsinki-2026.pdf">Slides (PDF)</a><a href="https://www.apiops.info/helsinki2026/">Event archive</a></div></li>
+          <li><strong>apidays India · August 2026</strong><p>Workshop: Creating Valuable Digital Capabilities with APIs: APIOps Cycles in Practice.</p><a href="https://confengine.com/conferences/apidays-india-2026/proposal/50211/creating-valuable-digital-capabilities-with-apis-apiops-cycles-in-practice">Workshop information <Icon icon="arrow-right" /></a></li>
+          <li><strong>APIOps Paris · December 2026</strong><p>Practitioner working-conference facilitation alongside the opening talk above.</p><a href="https://www.apiops.info/paris/">Programme <Icon icon="arrow-right" /></a></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="theme-section">
       <div>
         <p class="eyebrow"><span></span> Current themes</p>
@@ -71,6 +127,26 @@ const themes = [
 </BaseLayout>
 
 <style>
+  .appearances-section { display: grid; gap: 2rem; min-width: 0; }
+  .appearances-section h2 { font-size: clamp(1.8rem, 3vw, 2.8rem); }
+  .recording-grid { display: grid; gap: 1.5rem; }
+  .recording-card { min-width: 0; border: 1px solid var(--panel-border); border-radius: var(--rounded-sm); overflow: hidden; background: var(--gradient-subtle); box-shadow: var(--shadow-sm); }
+  .video-preview { display: block; position: relative; color: #fff; background: var(--color-neutral-graphite); }
+  .video-preview img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .video-label { display: flex; align-items: center; justify-content: center; gap: .5rem; padding: .8rem; background: var(--accent-dark); color: var(--accent-text-over); font-weight: 600; }
+  .recording-copy { display: grid; gap: .8rem; padding: 1.35rem; }
+  .recording-copy h3 { font-size: 1.35rem; line-height: 1.3; }
+  .appearance-meta { color: var(--muted); font-size: var(--text-sm); }
+  .additional-appearances { display: grid; gap: 1rem; }
+  .additional-appearances h3 { font-size: var(--text-xl); }
+  .appearance-list { list-style: none; padding: 0; margin: 0; }
+  .appearance-list li { display: grid; gap: .5rem; padding-block: 1rem; border-top: 1px solid var(--panel-border); }
+  .appearance-list p { color: var(--muted); }
+  .appearances-section a { overflow-wrap: anywhere; }
+  .appearance-list a, .recording-copy a { display: inline-flex; align-items: center; gap: .4rem; width: fit-content; }
+  .resource-links { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
+  @media (min-width: 50em) { .recording-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
   .speaking-page {
     display: grid;
     gap: clamp(4rem, 8vw, 7rem);
