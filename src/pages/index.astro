@@ -50,30 +50,15 @@ const services = [
 
 const helpAreas = [
   {
-    title: 'Strategy, ownership & operating models',
-    text: 'When a technology strategy needs to work across teams and vendors, we clarify responsibilities and decisions. We also provide experienced client-side technology leadership without a full-time executive appointment.',
-    href: '/how-we-help/',
+    "title": "A strategy that crosses teams and vendors",
+    "text": "When ownership or decision rights are unclear, client-side leadership helps teams turn a technology strategy into delivery decisions.",
+    "href": "/how-we-help/#advisory"
   },
   {
-    title: 'Architecture & integration modernisation',
-    text: 'We help organisations modernise when legacy systems, accumulated integrations or architecture choices are making change slower, riskier or more expensive than it needs to be.',
-    href: '/work/integration-architecture-design-for-strategic-transformation/',
-  },
-  {
-    title: 'Platforms, APIs & productization',
-    text: 'We help turn shared platforms, APIs, integrations and other reusable assets into products that have clear consumers, ownership, value, lifecycle decisions and a reason to evolve.',
-    href: '/work/platform-product-vision-for-ai-enabled-services/',
-  },
-  {
-    title: 'Governance that enables delivery',
-    text: 'We design governance that gives teams useful principles, responsibilities and guardrails without creating unnecessary approval layers or separating governance from the realities of delivery.',
-    href: '/work/api-governance-transformation-for-scalable-growth/',
-  },
-  {
-    title: 'AI & automation readiness',
-    text: 'When teams need to adopt AI-assisted software development and testing, or prepare systems for AI agents, we connect practical skills with architecture and integration decisions.',
-    href: '/how-we-help/#capability-development',
-  },
+    "title": "Existing systems that need to serve AI agents",
+    "text": "Integration renewal and practical AI-assisted development and testing often need to progress together.",
+    "href": "/how-we-help/#capability-development"
+  }
 ];
 
 const waysToWork = [
@@ -157,6 +142,15 @@ const waysToWork = [
       </ol>
     </section>
 
+    <section class="wrapper section-block work-section">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Selected work</p><h2>Change, made tangible.</h2></div>
+        <a href="/work/">View all work <Icon icon="arrow-right" /></a>
+      </div>
+      <p class="section-lead">A target integration architecture, a sequenced platform roadmap and shared API governance practices: three examples of what the work produced, and the situations behind them.</p>
+      <ul class="work-grid">{projects.map((project) => <li><PortfolioPreview project={project} /></li>)}</ul>
+    </section>
+
     <section class="dark-panel">
       <div class="wrapper dark-grid">
         <div>
@@ -175,7 +169,7 @@ const waysToWork = [
       <div class="section-intro">
         <p class="eyebrow"><span></span> Where we typically help</p>
         <h2>Specific problems, connected work.</h2>
-        <p>The problems we are asked to help with often appear in one part of the organisation, but their causes cross several boundaries. We work across strategy, architecture, technology and ways of working to understand the whole problem rather than treating only the most visible symptom.</p>
+        <p>Some assignments need ongoing support alongside a focused review or roadmap. Two common situations:</p>
       </div>
       <ul class="help-list">
         {helpAreas.map((area) => (
@@ -187,15 +181,6 @@ const waysToWork = [
           </li>
         ))}
       </ul>
-    </section>
-
-    <section class="wrapper section-block work-section">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span></span> Selected work</p><h2>Change, made tangible.</h2></div>
-        <a href="/work/">View all work <Icon icon="arrow-right" /></a>
-      </div>
-      <p class="section-lead">Our work ranges from architecture renewal and integration modernisation to platform strategy, governance and AI readiness. The situations are different, but they often share the same challenge: the change crosses organisational and technical boundaries, and the existing architecture, ownership or ways of working no longer fit what needs to happen next.</p>
-      <ul class="work-grid">{projects.map((project) => <li><PortfolioPreview project={project} /></li>)}</ul>
     </section>
 
     {recentPosts.length > 0 && (

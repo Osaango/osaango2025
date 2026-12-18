@@ -1,27 +1,31 @@
 ---
-title: "AI-Assisted Legacy Integration Modernisation"
+title: "Planning legacy integration renewal with incomplete documentation"
 publishDate: 2026-05-27 00:00:00
 img: ../../assets/renewing-legal-systems.png
 img_alt: A tree surrounding legal digital services
 description: |
-  Used AI-assisted discovery to map legacy integration dependencies, information flows and ownership, then created an architecture renewal roadmap for APIs, integrations and platform capabilities.
+  With critical services running and documentation incomplete, Osaango mapped dependencies and ownership using AI-assisted discovery and created an architecture renewal roadmap.
 tags:
   - AI
   - Legacy modernisation
   - Integration architecture
 ---
 
-## Challenge
+## The situation
 
 The organisation needed to renew legacy integrations while keeping critical services running. Documentation was incomplete, ownership was fragmented and the current architecture made change slow.
 
-## What we did
+## Osaango’s contribution
 
 - Used AI-assisted analysis and architectural discovery methods to speed up understanding of legacy systems.
 - Mapped integration dependencies, information flows and service ownership.
 - Identified modernisation opportunities aligned with target architecture principles.
 - Created a practical architecture renewal roadmap for APIs, integrations and platform capabilities.
 
-## Outcome
+## What the work produced
 
-A clearer path for legacy modernisation, stronger architecture governance and practical priorities for moving toward an API-first and AI-ready integration environment.
+An architecture renewal roadmap for APIs, integrations and platform capabilities, with modernisation opportunities linked to target architecture principles.
+
+## Why it mattered
+
+The dependency, information-flow and ownership analysis gave the organisation a basis for prioritising renewal work while considering the critical services it needed to keep running. The work described here concerns discovery and architecture planning, rather than a completed migration.
