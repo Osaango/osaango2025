@@ -31,15 +31,27 @@ const recentPosts = (await getCollection('blog'))
   .slice(0, 3);
 
 const services = [
-  { number: '01', title: 'Understand what is blocking progress', text: 'We clarify what the organisation is trying to achieve, what is getting in the way, and where unclear ownership, dependencies or competing priorities are making progress difficult.' },
-  { number: '02', title: 'Design how it should work', text: 'We work out how responsibilities, architecture, platforms, governance and ways of working need to come together to support the change and the business outcomes behind it.' },
-  { number: '03', title: 'Make the change sustainable', text: 'We turn those decisions into practical operating models, reusable capabilities and ways of working that teams can apply, improve and scale as the organisation evolves.' },
+  {
+    "number": "01",
+    "title": "Independent consulting and technology advisory",
+    "text": "Senior support for architecture decisions, API and platform strategy, integration modernisation and client-side technology leadership. We work alongside your teams and delivery partners."
+  },
+  {
+    "number": "02",
+    "title": "Practical AI and technology capability development",
+    "text": "Help experienced teams adopt AI-assisted development and testing, build AI-enabled applications, and improve API, integration and architecture practices."
+  },
+  {
+    "number": "03",
+    "title": "Focused assessments and decision workshops",
+    "text": "An independent review or facilitated workshop for a bounded architecture, API, integration or AI-readiness question. Agree the scope around the decision you need to make."
+  }
 ];
 
 const helpAreas = [
   {
     title: 'Strategy, ownership & operating models',
-    text: 'We help when responsibilities, decision-making and ways of working no longer support what the organisation is trying to achieve, or when several teams need to work together but ownership and decision rights are unclear.',
+    text: 'When a technology strategy needs to work across teams and vendors, we clarify responsibilities and decisions. We also provide experienced client-side technology leadership without a full-time executive appointment.',
     href: '/how-we-help/',
   },
   {
@@ -59,44 +71,34 @@ const helpAreas = [
   },
   {
     title: 'AI & automation readiness',
-    text: 'We help organisations work out where AI and automation can create real value and whether the architecture, integrations, information, responsibilities and operating practices are ready to support them.',
-    href: '/blog/capability-orchestration-missing-layer-in-digital-strategy/',
+    text: 'When teams need to adopt AI-assisted software development and testing, or prepare systems for AI agents, we connect practical skills with architecture and integration decisions.',
+    href: '/how-we-help/#capability-development',
   },
 ];
 
 const waysToWork = [
   {
-    title: 'Consulting and advisory',
-    text: 'We work with organisations on strategy, architecture, governance, platforms, APIs, integrations and transformation challenges. Engagements can range from focused assessments and decision support to longer programmes where several parts of the organisation need to change together.',
-    href: '/how-we-help/',
+    "title": "Work alongside your team",
+    "text": "Bring an independent senior adviser into a multi-vendor transformation, a platform renewal or a difficult technology decision. Coaching can support the people taking on new responsibilities.",
+    "href": "/how-we-help/#advisory"
   },
   {
-    title: 'Coaching',
-    text: 'We coach architects, product managers, technology leaders and other people who are responsible for making change happen across organisational boundaries.',
-    href: '/how-we-help/',
+    "title": "Develop team practices",
+    "text": "Combine hands-on exercises, your own scenarios and follow-through to put AI-assisted development, testing and architecture practices into everyday use.",
+    "href": "/how-we-help/#capability-development"
   },
   {
-    title: 'Training and workshops',
-    text: 'We provide practical training and facilitated workshops on API and integration management, product thinking, architecture, governance, AI readiness and APIOps Cycles.',
-    href: '/how-we-help/',
-  },
-  {
-    title: 'Speaking',
-    text: 'We speak at conferences, leadership events and internal company events about APIs, integrations, capability and product thinking, AI readiness, APIOps Cycles and the organisational challenges behind digital transformation.',
-    href: '/speaking/',
-  },
-  {
-    title: 'APIOps Community and partnerships',
-    text: 'Organisations and practitioners can join, host or partner with the global APIOps Community through meetups, conferences, shared methods and collaboration.',
-    href: 'https://apiops.info/',
-  },
+    "title": "Start with a bounded question",
+    "text": "Use a focused assessment or decision workshop to review your architecture, APIs, integrations or readiness for AI agents before choosing the next step.",
+    "href": "/how-we-help/#assessments"
+  }
 ];
 
 ---
 
 <BaseLayout
   title="Make complex change flow. | Osaango"
-  description="Osaango helps organisations move difficult digital change forward when strategy, architecture, technology, ownership and ways of working need to change together."
+  description="Independent architecture and technology advisory, practical AI capability development, and focused assessments and workshops from Osaango."
   isHome={true}
 >
   <main>
@@ -104,7 +106,7 @@ const waysToWork = [
       <div class="hero-copy">
         <p class="eyebrow"><span></span> Strategy &middot; Architecture &middot; Change</p>
         <h1>Make complex change <em>flow.</em></h1>
-        <p class="lead">We help organisations move difficult digital change forward when strategy, architecture, technology, ownership and ways of working need to change together.</p>
+        <p class="lead">Osaango helps organisations turn business and technology ambitions into working solutions, capabilities and practices. We combine independent architecture and technology advisory with practical AI development and testing training, assessments and workshops.</p>
         <div class="actions">
           <CallToAction href="https://calendly.com/marjukka-niinioja/meet-with-marjukka">Start a conversation <Icon icon="arrow-right" /></CallToAction>
           <CallToAction href="/work/" variant="secondary">See our work</CallToAction>
@@ -146,9 +148,9 @@ const waysToWork = [
     <section class="wrapper section-block approach">
       <div class="section-intro">
         <p class="eyebrow"><span></span> How we help</p>
-        <h2>Clarity across the whole system.</h2>
-        <p>Digital transformation rarely gets stuck because of one technology or one team. Business goals, ownership, architecture and ways of working all affect what can actually be delivered.</p>
-        <p>We help organisations understand where change is getting stuck, make the decisions needed to move forward, and turn those decisions into practical changes that teams can actually implement.</p>
+        <h2>Three ways to move forward.</h2>
+        <p>Senior expertise, directly involved. We connect strategic decisions with the implementation details that determine whether they work.</p>
+        <p>Independent of technology vendors and implementation platforms, we complement internal teams and delivery partners with focused support and practical follow-through.</p>
       </div>
       <ol class="service-grid">
         {services.map((service) => <li><span>{service.number}</span><h3>{service.title}</h3><p>{service.text}</p></li>)}
@@ -244,10 +246,10 @@ const waysToWork = [
             <li>Integration</li>
             <li>Automation</li>
           </ul>
-          <p>APIOps Cycles is a practical method for working through decisions where business needs, architecture, product thinking and technology meet.</p>
+          <p>APIOps Cycles is an open method with practical tools for working through decisions where business needs, architecture, product thinking and technology meet.</p>
           <p>The four cycles help teams identify the uncertainty that is preventing progress, gather the evidence they need, and make better decisions about capabilities, APIs, integrations and automation. The method connects those decisions to productization, governance and the way the resulting capabilities are provided and consumed.</p>
-          <p>You do not have to begin with a particular cycle. You start with the question or uncertainty that needs to be resolved and use the cycle that helps you work through it.</p>
-          <a href="/events/fixing-api-delivery-at-scale-apiops-cycles/">Explore APIOps Cycles <Icon icon="arrow-right" /></a>
+          <p>Osaango offers commercial advisory, facilitation and training using the method. The vendor-neutral APIOps Community provides a separate space for practitioner collaboration and knowledge exchange.</p>
+          <a href="/services/accelerate-your-apis-with-apiops-cycles/">Explore APIOps Cycles <Icon icon="arrow-right" /></a>
         </div>
       </div>
     </section>

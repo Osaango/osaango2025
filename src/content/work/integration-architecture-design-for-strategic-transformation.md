@@ -4,7 +4,7 @@ publishDate: 2026-05-26 00:00:00
 img: ../../assets/case-study-info-architecture-for-manufacturing.png
 img_alt: A tree made of oil pipes and digital integrations
 description: |
-  Designed integration architecture aligned with target architecture principles and long-term platform strategy for a growing international organisation.
+  Reviewed existing integrations, defined domain boundaries and integration patterns, and aligned service owners, architects and vendors on target architecture and interface responsibilities.
 tags:
   - Integration architecture
   - Target architecture

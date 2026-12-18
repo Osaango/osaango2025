@@ -4,7 +4,7 @@ publishDate: 2026-05-27 00:00:00
 img: ../../assets/renewing-legal-systems.png
 img_alt: A tree surrounding legal digital services
 description: |
-  Used AI-assisted analysis and architectural discovery methods to accelerate understanding of legacy integrations and identify modernisation opportunities across a fragmented platform landscape.
+  Used AI-assisted discovery to map legacy integration dependencies, information flows and ownership, then created an architecture renewal roadmap for APIs, integrations and platform capabilities.
 tags:
   - AI
   - Legacy modernisation
