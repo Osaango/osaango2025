@@ -5,55 +5,61 @@ import Icon from '../components/Icon.astro';
 
 const sections = [
   {
-    title: 'Consulting and advisory',
-    paragraphs: [
-      'We help organisations work through difficult strategy, architecture, governance, platform, API, integration and transformation questions, especially when the problem crosses several teams or technology domains.',
-      'A consulting engagement may begin with an assessment, architecture review, capability or operating-model analysis, or a focused decision that has become difficult to resolve internally. In longer engagements, we work alongside leaders and teams while architecture, governance, responsibilities and delivery practices evolve together.',
-      'The aim is not to leave behind a presentation that describes an ideal future. We work toward decisions, structures and practices that can actually be used in the organisation.',
-    ],
+    "id": "advisory",
+    "title": "Independent consulting and technology advisory",
+    "paragraphs": [
+      "Bring an independent perspective to a difficult architecture decision, a transformation spanning multiple vendors and systems, or a technology strategy that is proving complicated to implement across teams.",
+      "We advise on enterprise, solution and integration architecture; API, data and platform strategy; digital product and service development; and integration and platform modernisation. This includes practical AI and agent-ready architecture and the operating-model decisions needed to support it.",
+      "We provide client-side technology and transformation leadership, including coordination of architecture and delivery across vendors. Senior expertise works directly with your internal teams, implementation partners and larger consultancies, independently of platform and vendor choices.",
+      "Coaching supports architects, product managers and technology leaders as they take ownership of decisions and practices. The emphasis is on making operating models and technology strategies work in real delivery environments."
+    ]
   },
   {
-    title: 'Coaching',
-    paragraphs: [
-      'We coach architects, product managers, technology leaders and other people who are responsible for making complex change happen across organisational boundaries.',
-      'Coaching gives the person responsible for the work an experienced outside perspective while they deal with real decisions about architecture, platforms, APIs, integrations, governance, product responsibilities and ways of working.',
-      'Rather than handing the problem over to a consultant, we help the person leading the change clarify the situation, test assumptions, make stronger decisions and develop their own ability to lead the work.',
-      'Coaching can be used on its own or alongside a consulting engagement. It is particularly useful when new responsibilities, governance practices or ways of working need to become sustainable inside the organisation rather than remain dependent on external support.',
+    "id": "capability-development",
+    "title": "Practical AI and technology capability development",
+    "paragraphs": [
+      "For engineering and professional teams adopting AI, the work extends beyond learning to use a tool. We help experienced professionals develop practices for designing, building, testing and delivering systems effectively with AI.",
+      "Training covers AI-assisted software development, including GitHub Copilot, development workflows, AI-assisted testing and test automation. Teams can also work on testing AI-enabled applications and LLM-based systems, building AI-enabled applications and integrating AI capabilities into existing services.",
+      "Hands-on exercises and real customer scenarios connect learning to everyday work. Team adoption and practical follow-through help participants apply new review, testing and delivery practices after the session. Scope and format are agreed around the team’s experience and goals.",
+      "API, integration and architecture training, product and platform development, and ways-of-working support complement the AI offering. The focus is on shared practices and judgement across tools and technologies."
     ],
+    "href": "/blog/from-hill-to-valley-how-ai-is-moving-the-software-development-bottleneck/",
+    "linkText": "Read our perspective on AI-assisted development"
   },
   {
-    title: 'Training and workshops',
-    paragraphs: [
-      'We provide practical training and facilitated workshops for teams working with APIs, integrations, architecture, governance, product thinking, AI readiness and APIOps Cycles.',
-      'Training can be delivered as focused sessions, longer programmes or workshops built around the organisation\'s own situation. Where appropriate, participants work with real decisions and examples from their environment rather than generic exercises.',
-      'The goal is not only to transfer knowledge, but to help teams develop shared language, clearer practices and the confidence to apply the ideas after the session.',
-    ],
+    "id": "assessments",
+    "title": "Focused assessments and decision workshops",
+    "paragraphs": [
+      "You can engage Osaango for a bounded question or decision. A focused review or workshop can help you choose a direction without committing to a wider transformation programme.",
+      "Assessment topics include independent architecture and API assessments, API framework and implementation reviews, integration and event architecture, and AI, Model Context Protocol (MCP) and agent-ready architecture.",
+      "Targeted decision workshops can address business capability and API productisation, operating-model choices and governance improvements. We agree the question, scope and form of the work together, based on the evidence and stakeholders needed to make progress."
+    ]
   },
   {
-    title: 'Speaking',
-    paragraphs: [
-      'We speak at conferences, leadership events and internal company events about the organisational and architectural challenges behind digital transformation.',
-      'Topics include APIs, integrations, capability and product thinking, AI readiness, APIOps Cycles, governance, platform strategy and the practical realities of changing how organisations make technology decisions.',
+    "id": "speaking",
+    "title": "Speaking",
+    "paragraphs": [
+      "Conference and company talks connect architecture, APIs, integrations, AI and capability development with the practical realities of technology change."
     ],
-    href: '/speaking/',
-    linkText: 'Explore speaking topics',
+    "href": "/speaking/",
+    "linkText": "Explore speaking topics"
   },
   {
-    title: 'APIOps Community and partnerships',
-    paragraphs: [
-      'Osaango is closely involved in the global APIOps Community, which brings practitioners together through meetups, conferences, shared methods and practical learning.',
-      'Organisations can participate by hosting or supporting a meetup, contributing speakers or expertise, collaborating on community activities, or exploring a broader partnership.',
-      'Community participation is not the same as buying an Osaango service. The purpose is to create a wider space where practitioners can exchange experience, challenge methods and develop better ways of working together.',
+    "id": "open-methods",
+    "title": "Open methods and practitioner collaboration",
+    "paragraphs": [
+      "APIOps Cycles is an open method and set of practical tools supporting business and technology capability development. Osaango provides commercial consulting, advisory, facilitation and training, using the method where it helps the customer’s situation.",
+      "APIOps Community is vendor-neutral practitioner collaboration and knowledge exchange through meetups, conferences and shared learning. Participation is separate from buying an Osaango service."
     ],
-    href: 'https://apiops.info/',
-    linkText: 'Explore the APIOps Community',
-  },
+    "href": "https://apiops.info/",
+    "linkText": "Explore the APIOps Community"
+  }
 ];
 ---
 
 <BaseLayout
-  title="How we help | Osaango"
-  description="Consulting, advisory, coaching, training, workshops, speaking and APIOps Community partnerships from Osaango."
+  title="Technology advisory, AI training and assessments | Osaango"
+  description="Independent technology advisory, practical AI development and testing training, and focused architecture, API and integration assessments and workshops."
 >
   <main class="wrapper help-page">
     <section class="hero-block">
@@ -65,7 +71,7 @@ const sections = [
 
     <div class="section-list">
       {sections.map((section) => (
-        <section>
+        <section id={section.id}>
           <h2>{section.title}</h2>
           <div>
             {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
@@ -76,7 +82,7 @@ const sections = [
     </div>
 
     <section class="contact-block">
-      <h2>Talk to us about working together.</h2>
+      <h2>Planning change, building team capabilities or weighing a decision?</h2>
       <CallToAction href="https://calendly.com/marjukka-niinioja/meet-with-marjukka">Start a conversation <Icon icon="arrow-right" /></CallToAction>
     </section>
   </main>

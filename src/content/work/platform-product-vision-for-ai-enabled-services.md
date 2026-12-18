@@ -4,7 +4,7 @@ publishDate: 2026-05-25 00:00:00
 img: ../../assets/case-study-mobile-integration-strategy.png
 img_alt: A connected digital tree growing on a mobile device
 description: |
-  Supported platform product and architecture leadership in defining reusable capabilities, AI-driven service opportunities and long-term platform direction.
+  Clarified integration needs, connected product strategy with API architecture and operating-model decisions, and built a sequenced roadmap for reusable platform capabilities.
 tags:
   - AI-enabled services
   - Platform strategy
